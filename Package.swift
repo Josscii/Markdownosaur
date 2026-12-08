@@ -12,7 +12,7 @@ let package = Package(
             targets: ["Markdownosaur"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-markdown.git", branch:"main")
+        .package(url: "https://github.com/swiftlang/swift-markdown.git", branch:"main")
     ],
     targets: [
         .target(

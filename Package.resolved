@@ -12,7 +12,7 @@
     {
       "identity" : "swift-markdown",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/apple/swift-markdown.git",
+      "location" : "https://github.com/swiftlang/swift-markdown.git",
       "state" : {
         "branch" : "main",
         "revision" : "97df6e2812adcf8698204ca5f0756563ef36e5c1"

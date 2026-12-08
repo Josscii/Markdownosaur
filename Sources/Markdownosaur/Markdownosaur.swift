@@ -51,6 +51,14 @@ public struct Markdownosaur: MarkupVisitor {
   mutating public func visitText(_ text: Text) -> NSAttributedString {
     return NSAttributedString(string: text.plainText, attributes: [.font: font, .foregroundColor: textColor])
   }
+
+  mutating public func visitSoftBreak(_ softBreak: SoftBreak) -> NSAttributedString {
+    return NSAttributedString(string: "\n", attributes: [.font: font, .foregroundColor: textColor])
+  }
+
+  mutating public func visitLineBreak(_ lineBreak: LineBreak) -> NSAttributedString {
+    return NSAttributedString(string: "\n", attributes: [.font: font, .foregroundColor: textColor])
+  }
   
   mutating public func visitEmphasis(_ emphasis: Emphasis) -> NSAttributedString {
     let result = NSMutableAttributedString()
